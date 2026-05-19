@@ -1,0 +1,8 @@
+#pragma once
+
+#define GAME_MOVE_FORWARD 0x57
+#define GAME_MOVE_BACKWARD 0x53
+#define GAME_MOVE_RIGHT 0x44
+#define GAME_MOVE_LEFT 0x41
+#define GAME_JUMP 0x20
+#define GAME_INVENTORY 0x45

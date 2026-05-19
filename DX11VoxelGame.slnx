@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DX11VoxelGame/DX11VoxelGame.vcxproj" Id="f2125a98-e995-41e1-a20f-b8932b1805bd" />
+</Solution>
